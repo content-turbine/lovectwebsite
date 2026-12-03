@@ -28,12 +28,6 @@ const testimonials: Testimonial[] = [
     name: "Chrissie Buchanan",
     designation: "Senior Director of Marketing at Macrometa",
   },
-  {
-    quote:
-      "As a growth stage company, Auryc relied on Content Turbine to be our extended marketing arm. They are a boutique marketing agency bringing a complete set of services from social media and website design to video and blog content. Having everything under one roof saved us a great deal of time and enabled us to strategize effectively. The results were visible in just a few weeks - improved web presence for our brand and many more in-bound conversions for our sales teams. In addition, the team at Content Turbine builds relationships, and I wish we would have known about them sooner.",
-    name: "Amod Setlur",
-    designation: "Co-Founder of Auryc",
-  },
 ];
 
 function initials(name: string) {
