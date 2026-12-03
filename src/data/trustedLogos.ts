@@ -5,7 +5,6 @@ export interface TrustedLogo {
 
 export const trustedLogos: TrustedLogo[] = [
   { name: "Airbyte", logo: "assets/icons/airbyte.svg" },
-  { name: "Auryc", logo: "assets/icons/Auryc.png" },
   { name: "Couchbase", logo: "assets/icons/couchbase.svg" },
   { name: "Fauna", logo: "assets/icons/fauna.svg" },
   { name: "Gridcentric", logo: "assets/icons/gridcentric.png" },
